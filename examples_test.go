@@ -7,7 +7,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/mjl-/bstore"
+	"xmjl.nl/bstore"
 )
 
 func Example() {

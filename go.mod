@@ -1,4 +1,4 @@
-module github.com/mjl-/bstore
+module xmjl.nl/bstore
 
 go 1.26.0
 
